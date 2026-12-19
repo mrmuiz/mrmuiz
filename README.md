@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="MUIZ - Emby plugins and tools" width="100%"></p>
+
 <h3 align="center">Plugins and tools that make Emby better</h3>
 
 <p align="center">
